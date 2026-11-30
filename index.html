@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Layout Flexbox Responsif - Tailwind CSS</title>
+    <!-- Memuat Tailwind CSS via CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-slate-100 text-slate-800 font-sans antialiased">
+
+    <!-- Container Utama -->
+    <div class="max-w-6xl mx-auto px-4 py-8">
+        
+        <!-- Bagian Header (Judul & Paragraf Pengantar) -->
+        <header class="text-center mb-10">
+            <h1 class="text-3xl md:text-4xl lg:text-5xl font-bold text-slate-900 mb-3">
+                Eksplorasi Arsitektur Modern
+            </h1>
+            <p class="text-base md:text-lg text-slate-600 max-w-2xl mx-auto">
+                Halaman ini mendemonstrasikan penggunaan dasar Tailwind CSS untuk tipografi, gambar, serta pengaturan tata letak menggunakan konsep Flexbox yang menyesuaikan ukuran layar perangkat.
+            </p>
+        </header>
+
+        <!-- Bagian Utama: Layout Flexbox Responsif -->
+        <!-- 
+            Penjelasan Class Flexbox & Responsif:
+            - flex flex-col   : Default (Mobile) menyusun item secara vertikal (atas ke bawah).
+            - md:flex-row     : Tablet ke atas (≥768px) mengubah arah susunan menjadi horizontal (kiri ke kanan).
+            - md:flex-wrap    : Tablet (≥768px) mengizinkan item turun ke baris baru jika ruang tidak cukup.
+            - lg:flex-nowrap  : Desktop (≥1024px) memaksa semua item sejajar dalam satu baris penuh.
+            - gap-6           : Memberikan jarak antar elemen sebesar 1.5rem (24px).
+        -->
+        <main class="flex flex-col md:flex-row md:flex-wrap lg:flex-nowrap gap-6">
+
+            <!-- Kartu 1 -->
+            <article class="bg-white rounded-xl shadow-md overflow-hidden flex flex-col w-full md:w-[calc(50%-0.75rem)] lg:w-1/3">
+                <img 
+                    src="https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=800&q=80" 
+                    alt="Desain Eksterior Minimalis" 
+                    class="w-full h-48 object-cover"
+                >
+                <div class="p-6 flex-1 flex flex-col justify-between">
+                    <div>
+                        <h2 class="text-xl font-semibold text-slate-900 mb-2">
+                            Desain Minimalis
+                        </h2>
+                        <p class="text-slate-600 text-sm leading-relaxed">
+                            Mengutamakan fungsi ruang dengan garis desain yang tegas, pencahayaan alami maksimal, serta pemilihan warna netral yang menenangkan.
+                        </p>
+                    </div>
+                </div>
+            </article>
+
+            <!-- Kartu 2 -->
+            <article class="bg-white rounded-xl shadow-md overflow-hidden flex flex-col w-full md:w-[calc(50%-0.75rem)] lg:w-1/3">
+                <img 
+                    src="https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?auto=format&fit=crop&w=800&q=80" 
+                    alt="Material Alami" 
+                    class="w-full h-48 object-cover"
+                >
+                <div class="p-6 flex-1 flex flex-col justify-between">
+                    <div>
+                        <h2 class="text-xl font-semibold text-slate-900 mb-2">
+                            Material Alami
+                        </h2>
+                        <p class="text-slate-600 text-sm leading-relaxed">
+                            Perpaduan tekstur kayu hangat, batu alam, dan permukaan granit untuk menciptakan keseimbangan antara estetika modern dan kenyamanan.
+                        </p>
+                    </div>
+                </div>
+            </article>
+
+            <!-- Kartu 3 -->
+            <article class="bg-white rounded-xl shadow-md overflow-hidden flex flex-col w-full md:w-full lg:w-1/3">
+                <img 
+                    src="https://images.unsplash.com/photo-1600566753190-17f0baa2a6c3?auto=format&fit=crop&w=800&q=80" 
+                    alt="Efisiensi Energi" 
+                    class="w-full h-48 object-cover"
+                >
+                <div class="p-6 flex-1 flex flex-col justify-between">
+                    <div>
+                        <h2 class="text-xl font-semibold text-slate-900 mb-2">
+                            Sirkulasi & Cahaya
+                        </h2>
+                        <p class="text-slate-600 text-sm leading-relaxed">
+                            Penataan bukaan ventilasi silang dan jendela kaca lebar guna mengurangi ketergantungan pada pencahayaan buatan di siang hari.
+                        </p>
+                    </div>
+                </div>
+            </article>
+
+        </main>
+
+    </div>
+
+</body>
+</html>
